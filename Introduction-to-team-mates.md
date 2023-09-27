@@ -1,6 +1,6 @@
-Group no:H6 <br/>
-Name:Bhagyavathi Shetty<br/>
-Mentor Name:Vijay Rayar Sir
+Group no: H6 <br/>
+Name: Bhagyavathi Shetty<br/>
+Mentor Name: Vijay Rayar Sir
 
 
 
